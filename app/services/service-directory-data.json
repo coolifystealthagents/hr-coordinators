@@ -1,0 +1,122 @@
+[
+  {
+    "name": "People & staffing",
+    "items": [
+      {
+        "path": "/services/employee-benefits-enrollment-support",
+        "title": "Employee Benefits Enrollment Support",
+        "image": "/service-photos/employee-benefits-enrollment-support.webp"
+      },
+      {
+        "path": "/services/employee-offboarding-coordination",
+        "title": "Employee offboarding coordination",
+        "image": "/refresh-20261112/service7.webp"
+      },
+      {
+        "path": "/services/employee-onboarding-support",
+        "title": "Employee onboarding support",
+        "image": "/refresh-20261112/service0.webp"
+      },
+      {
+        "path": "/services/employee-recognition-program-support",
+        "title": "Employee Recognition Program Support",
+        "image": "/service-photos/employee-recognition-program-support.webp"
+      },
+      {
+        "path": "/services/remote-hr-team-support",
+        "title": "Remote HR Team Support",
+        "image": "/service-photos/remote-hr-team-support.webp"
+      },
+      {
+        "path": "/services/training-administration",
+        "title": "Training administration",
+        "image": "/refresh-20261112/service3.webp"
+      }
+    ]
+  },
+  {
+    "name": "Records & reporting",
+    "items": [
+      {
+        "path": "/services/employee-records",
+        "title": "Employee records support",
+        "image": "/refresh-20261112/service2.webp"
+      },
+      {
+        "path": "/services/hr-audit-preparation-support",
+        "title": "HR Audit Preparation Support",
+        "image": "/service-photos/hr-audit-preparation-support.webp"
+      },
+      {
+        "path": "/services/people-operations-reporting",
+        "title": "People operations reporting",
+        "image": "/refresh-20261112/service5.webp"
+      }
+    ]
+  },
+  {
+    "name": "Clients & communication",
+    "items": [
+      {
+        "path": "/services/hr-communication-campaign-management",
+        "title": "HR Communication Campaign Management",
+        "image": "/service-photos/hr-communication-campaign-management.webp"
+      }
+    ]
+  },
+  {
+    "name": "Projects & operations",
+    "items": [
+      {
+        "path": "/services/hr-task-coordination",
+        "title": "HR Task Coordination",
+        "image": "/service-photos/hr-task-coordination.webp"
+      },
+      {
+        "path": "/services/leave-request-coordination",
+        "title": "Leave request coordination",
+        "image": "/refresh-20261112/service6.webp"
+      },
+      {
+        "path": "/services/performance-review-coordination",
+        "title": "Performance Review Coordination",
+        "image": "/service-photos/performance-review-coordination.webp"
+      },
+      {
+        "path": "/services/policy-acknowledgments",
+        "title": "Policy acknowledgment support",
+        "image": "/refresh-20261112/service4.webp"
+      },
+      {
+        "path": "/services/temporary-hr-project-assistance",
+        "title": "Temporary HR Project Assistance",
+        "image": "/service-photos/temporary-hr-project-assistance.webp"
+      },
+      {
+        "path": "/services/virtual-hr-assistant-benefits",
+        "title": "Virtual HR Assistant Benefits",
+        "image": "/service-photos/virtual-hr-assistant-benefits.webp"
+      }
+    ]
+  },
+  {
+    "name": "Systems & delivery",
+    "items": [
+      {
+        "path": "/services/hr-workflow-automation",
+        "title": "HR Workflow Automation",
+        "image": "/service-photos/hr-workflow-automation.webp"
+      }
+    ]
+  },
+  {
+    "name": "Scheduling & follow-up",
+    "items": [
+      {
+        "path": "/services/interview-scheduling",
+        "title": "Interview scheduling",
+        "image": "/refresh-20261112/service1.webp"
+      }
+    ]
+  }
+]
