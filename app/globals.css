@@ -40,3 +40,14 @@ footer{display:grid;grid-template-columns:2fr 1fr 1fr;gap:7vw;padding:70px max(2
   .article-body{order:1}
   .article-sidebar .toc{display:none}
 }
+
+/* Leave the description available to screen readers. */
+html:root body main figure.fr-hero-photo > figcaption:not(:has(a,button,input,h1,h2,h3,blockquote)),
+html:root body main figure.ip-service-photo > figcaption:not(:has(a,button,input,h1,h2,h3,blockquote)),
+html:root body main figure.lx-photo > figcaption:not(:has(a,button,input,h1,h2,h3,blockquote)){position:absolute!important;inset:auto!important;width:1px!important;height:1px!important;min-height:0!important;min-width:0!important;overflow:hidden!important;clip-path:inset(50%)!important;white-space:nowrap!important;margin:-1px!important;padding:0!important;border:0!important;box-shadow:none!important;pointer-events:none!important}
+html:root body main figure.fr-hero-photo{border-bottom:0!important;padding-bottom:0!important}
+
+@media(min-width:960px){
+html:root:has(link[rel="canonical"]:is([href$="hrcoordinators.com/privacy"],[href$="hrcoordinators.com/privacy"],[href$="hrcoordinators.com/privacy/"])) body main .content-wrap > .prose:only-child{margin-inline:auto!important}
+}
+
