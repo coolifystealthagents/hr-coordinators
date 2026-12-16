@@ -24,5 +24,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     data-website-id="dc_9gk7naudb68att"
     data-domain="hrcoordinators.com"
     strategy="afterInteractive"
-  /></body></html>;
+  /><Reader17 /></body></html>;
 }
+
+import Reader17 from "./Reader17";
