@@ -1,0 +1,72 @@
+{
+  "heading": "Make every employee handoff feel considered.",
+  "intro": "Give recurring HR coordination a clear owner, from onboarding and benefits administration to employee records and scheduling. Your HR team defines the policies, approvals and escalation rules.",
+  "directory": "Explore HR coordination services",
+  "dirIntro": "Start with the employee administration queue that creates recurring follow-up.",
+  "scopeTitle": "Keep the employee experience organized.",
+  "scopeIntro": "The role should make each administrative step clear to employees and internal owners, while keeping sensitive decisions and records within your approved process.",
+  "scope": [
+    [
+      "Employee lifecycle coordination",
+      "Track onboarding, offboarding, approved enrollment steps, document requests and employee communications."
+    ],
+    [
+      "Records and operational follow-through",
+      "Maintain authorized HR records, scheduling requirements, reminders and reporting handoffs."
+    ],
+    [
+      "HR decisions remain with your team",
+      "Personnel actions, policy interpretation, benefit eligibility, pay approvals and sensitive employee issues stay with qualified HR owners."
+    ]
+  ],
+  "workflow": [
+    [
+      "Define the HR activities",
+      "Map recurring tasks, employee channels, access rules and policy owners."
+    ],
+    [
+      "Match relevant experience",
+      "Discuss the coordination skills, systems and coverage the role requires."
+    ],
+    [
+      "Establish secure workflows",
+      "Set approved messaging, permissions, document handling and escalation procedures."
+    ],
+    [
+      "Review the handoff quality",
+      "Check task completion, records, responses and exceptions before extending the role."
+    ]
+  ],
+  "faq": [
+    [
+      "Can we start with one employee lifecycle process?",
+      "Yes. A defined onboarding, enrollment or records queue can be used to establish the workflow and review standard."
+    ],
+    [
+      "Can the assistant work within our HR platform?",
+      "Discuss approved tools, permissions and training during scoping. Access should reflect the agreed responsibilities."
+    ],
+    [
+      "Who makes employee and policy decisions?",
+      "Your authorized HR team retains policy interpretation, eligibility, personnel and pay decisions."
+    ],
+    [
+      "How can we evaluate the role?",
+      "Review checklist completion, record accuracy, response timing and whether exceptions reach the designated owner."
+    ]
+  ],
+  "close": [
+    "Build a more dependable HR workflow.",
+    "Share the recurring employee administration tasks, systems and handoffs that need consistent support."
+  ],
+  "ctaLabel": "Book a Free Consultation",
+  "hero": {
+    "src": "/service-overview/hero.webp",
+    "alt": "Colleagues discussing documents in a contemporary office meeting",
+    "width": 1320,
+    "height": 880
+  },
+  "faqIntro": "Clarify employee communications, records access and HR approval ownership.",
+  "heroId": "",
+  "ctaId": ""
+}
