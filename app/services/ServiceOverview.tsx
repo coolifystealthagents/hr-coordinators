@@ -16,6 +16,9 @@ export default function ServiceOverview({ extra }: { extra?: ReactNode }) {
   const count = directory.reduce((total, group) => total + group.items.length, 0);
   return (
     <div className={styles.page}>
+      <link rel="preload" href="/refresh-20261112/brand-variable.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
+      <link rel="preload" href="https://fonts.gstatic.com/s/dmsans/v17/rP2Yp2ywxg089UriI5-g4vlH9VoD8Cmcqbu0-K6z9mXg.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
+      <link rel="preload" href="https://fonts.gstatic.com/s/newsreader/v26/cY9AfjOCX1hbuyalUrK4397yjIJFJpc.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
       <section className={styles.heroBand} aria-labelledby="services-heading">
         <div className={`${styles.wrap} ${styles.hero}`}>
           <div className={styles.heroCopy}>
@@ -26,7 +29,9 @@ export default function ServiceOverview({ extra }: { extra?: ReactNode }) {
               <Link id={data.heroId || undefined} className={styles.secondary} href="/contact-us">Contact us <span aria-hidden="true">↗</span></Link>
             </div>
           </div>
-          <Image className={styles.heroImage} src={data.hero.src} alt={data.hero.alt} width={data.hero.width} height={data.hero.height} preload unoptimized sizes="(max-width: 850px) calc(100vw - 36px), 44vw" />
+          <img className={styles.heroImage} src={data.hero.src} alt={data.hero.alt} width={data.hero.width} height={data.hero.height}
+            srcSet="/service-overview/hero-640.webp 640w, /service-overview/hero-800.webp 800w, /service-overview/hero-1000.webp 1000w, /service-overview/hero.webp 1320w" sizes="(max-width: 850px) calc(100vw - 36px), (max-width: 1280px) 43vw, 540px"
+            loading="eager" decoding="async" fetchPriority="high" />
         </div>
       </section>
 
